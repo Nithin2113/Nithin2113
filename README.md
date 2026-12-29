@@ -1,67 +1,29 @@
-<h2 align="center">Hi, I’m Nithin</h2>
+# Hi, I'm Nithin Chari
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student;Open+Source+Contributor;Backend+and+Full-Stack+Developer;Learning+by+Building&center=true&width=640&height=38">
-</p>
+Final-year CSE student at The Oxford College of Engineering, Bengaluru (VTU, 2027). I build backend and AI systems — mostly Python and Node, with a soft spot for distributed systems and agents that actually do work.
 
----
+Currently open to SDE / AI engineering internships.
 
-## About
-- Software Engineering student focused on **backend and full-stack development**
-- Interested in building **scalable, maintainable software systems**
-- Experience with **API-driven architectures** and modern web applications
-- Comfortable working across backend, frontend integration, and databases
-- Strong focus on fundamentals, clean code, and continuous improvement
+## Featured projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [distributed-kv-store](https://github.com/Nithin2113/distributed-kv-store) | Fault-tolerant key-value store with quorum-based replication and version-based conflict handling | Python, Docker, REST |
+| [PulsePoint-AI](https://github.com/Nithin2113/PulsePoint-AI) | Turns long videos into short clips using transcription, audio and visual signals | Python, Streamlit, Whisper, OpenCV |
+| [traffic-openenv](https://github.com/Nithin2113/traffic-openenv) | Four-way traffic signal simulation environment with reproducible benchmarks against baselines | Python, OpenEnv, Hugging Face Spaces |
 
-## Tech Stack
+## Currently building (January)
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,rust,js,ts&perline=8" />
-</p>
+- **OrbitDB Cloud** — taking my KV store further: Raft consensus, write-ahead log, chaos tests, benchmarks
+- **ClipForge Agent** — an agentic creative studio: prompt in, planned tool calls, generated media out
+- **TrafficBrain** — training a PPO agent on the traffic environment and measuring it against fixed-timer baselines
 
----
+## Stack
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind" />
-</p>
+Python · Java · JavaScript/TypeScript · Node/Express · React · REST APIs · PostgreSQL/MySQL/MongoDB · Docker · AWS · Linux · Git
 
----
+## Contact
 
-### Backend & APIs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-</p>
-
----
-
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase" />
-</p>
-
----
-
-### Cloud & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,git,github,linux,docker,postman" />
-</p>
-
----
-
-## Current Focus
-- Strengthening **Data Structures & Algorithms (DSA)**
-- Building **full-stack applications** with clean architecture
-- Developing **SaaS-style products** with real-world use cases
-- Designing reliable **backend services & REST APIs**
-- Improving **system design** and **database modeling**
-- Contributing to open-source and learning in public
-
----
-
-<p align="center">
-  <sub>Focused on fundamentals. Building with intent. Improving every iteration.</sub>
-</p>
+- Email: nithint.connect@gmail.com
+- LinkedIn: [linkedin.com/in/nithin2113](https://www.linkedin.com/in/nithin2113)
+- Bengaluru, India
